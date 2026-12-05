@@ -103,7 +103,7 @@ MQT FlowViz is a native macOS/iPadOS application. To run the app on your device:
 
 > [!NOTE]
 > FlowViz requires previously exported compilation trace files (`.json`) generated explicitly by the `mqt.predictor` framework to visualize data. Ensure you have exported a valid predictor trace from the Python framework before using the app.
-> Refer to the MQT Predictor documentation's [_Tracing the Compilation_](https://mqt.readthedocs.io/projects/predictor/en/latest/tracing.html) section for more information.
+> Refer to the MQT Predictor documentation's [_Tracing the Compilation_](https://mqt.readthedocs.io/projects/predictor/latest/tracing.html) section for more information.
 
 ## System Requirements
 

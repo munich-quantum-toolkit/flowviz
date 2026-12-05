@@ -16,10 +16,10 @@ releases may include breaking changes.
 - ✨ Implement MQT FlowViz application ([**@linus-hologram**])
 - 🔧 Add the license and pre-commit configuration ([#1]) ([**@flowerthrower**])
 
-<!-- PR links -->
+<!-- PR links (sorted by PR number in descending order) -->
 
-[#1]: https://github.com/munich-quantum-toolkit/flowviz/pull/1
 [#4]: https://github.com/munich-quantum-toolkit/flowviz/pull/4
+[#1]: https://github.com/munich-quantum-toolkit/flowviz/pull/1
 
 <!-- Contributors -->
 
