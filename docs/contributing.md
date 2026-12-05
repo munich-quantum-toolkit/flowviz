@@ -60,4 +60,22 @@ uvx prek run -a
 The Swift formatter uses the repository's Google-style configuration in
 `.swift-format`.
 
+## Releasing a New Version
+
+When it is time to release a new version of MQT FlowViz, create a PR that
+prepares the release. This PR should:
+
+- move the changes from the _Unreleased_ section of the changelog to a new
+  version section,
+- add the release date,
+- update the version links at the bottom of the changelog,
+- ensure that the changelog covers all changes since the last release, and
+- update the app's marketing version in the Xcode project.
+
+After merging the release-preparation PR, run the [release workflow] from
+`main`. Enter the version without the `v` prefix (for example, `1.0.0`) and
+approve the `release` environment when prompted. The workflow creates the
+`vX.Y.Z` tag and publishes the GitHub release.
+
 [issues]: https://github.com/munich-quantum-toolkit/flowviz/issues
+[release workflow]: https://github.com/munich-quantum-toolkit/flowviz/actions/workflows/release.yml
