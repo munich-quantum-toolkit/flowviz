@@ -30,3 +30,4 @@ jobs:
           organization: ${{ github.repository_owner }}
           project-type: other
           repository: ${{ github.event.repository.name }}
+          synchronize-gitignore: false
