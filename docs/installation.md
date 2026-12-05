@@ -26,5 +26,5 @@ MQT FlowViz is a native macOS and iPadOS application built with Xcode.
 
 FlowViz visualizes compilation trace files (`.json`) exported by MQT Predictor.
 See
-[Tracing the Compilation](https://mqt.readthedocs.io/projects/predictor/en/latest/tracing.html)
+[Tracing the Compilation](https://mqt.readthedocs.io/projects/predictor/latest/tracing.html)
 for details on generating a compatible trace.

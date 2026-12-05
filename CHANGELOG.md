@@ -24,11 +24,11 @@ releases may include breaking changes.
 - 🧹 Polish the application and repository for the first public release ([#2])
   ([**@flowerthrower**])
 
-<!-- PR links -->
+<!-- PR links (sorted by PR number in descending order) -->
 
-[#1]: https://github.com/munich-quantum-toolkit/flowviz/pull/1
-[#2]: https://github.com/munich-quantum-toolkit/flowviz/pull/2
 [#4]: https://github.com/munich-quantum-toolkit/flowviz/pull/4
+[#2]: https://github.com/munich-quantum-toolkit/flowviz/pull/2
+[#1]: https://github.com/munich-quantum-toolkit/flowviz/pull/1
 
 <!-- Contributors -->
 
